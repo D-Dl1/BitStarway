@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>组件样式指南 — 比特次元</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="../css/bdc.css" />
+  <style>
+    /* 仅用于样式指南页面本身的辅助样式，不影响其他页面 */
+    .sg-page       { padding: 4rem 2rem; }
+    .sg-wrap       { max-width: 1160px; margin: 0 auto; }
+    .sg-section    { margin-bottom: 5rem; }
+    .sg-title      {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--swatch--gray-400);
+      border-bottom: 1px solid var(--swatch--gray-150);
+      padding-bottom: 0.75rem;
+      margin-bottom: 2rem;
+    }
+    .sg-label      {
+      font-size: 0.72rem;
+      color: var(--swatch--gray-450);
+      margin-bottom: 0.5rem;
+      font-family: var(--font-mono);
+    }
+    .sg-row        { display: flex; align-items: flex-start; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+    .sg-swatch-row { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+    .sg-swatch     { width: 56px; }
+    .sg-swatch-dot { width: 56px; height: 56px; border-radius: 8px; border: 1px solid var(--swatch--gray-150); margin-bottom: 0.4rem; }
+    .sg-swatch-name{ font-size: 0.65rem; color: var(--swatch--gray-500); line-height: 1.4; font-family: var(--font-mono); }
+    .sg-block      { margin-bottom: 1.5rem; }
+    .sg-hint       { font-size: 0.8rem; color: var(--swatch--gray-450); margin-top: 0.5rem; }
+  </style>
+</head>
+<body>
+
+  <!-- ═══ NAV ══════════════════════════════════════════════ -->
+  <header class="nav_wrap">
+    <div class="bdc-nav-inner">
+      <a href="../index.html" class="bdc-brand">
+        <div class="bdc-brand-mark">
+          <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="8" cy="3" r="1.6"/><circle cx="3" cy="11" r="1.6"/><circle cx="13" cy="11" r="1.6"/>
+            <line x1="8" y1="3" x2="3" y2="11" stroke="white" stroke-width="1.3"/>
+            <line x1="8" y1="3" x2="13" y2="11" stroke="white" stroke-width="1.3"/>
+            <line x1="3" y1="11" x2="13" y2="11" stroke="white" stroke-width="1.3"/>
+          </svg>
+        </div>
+        <span class="bdc-brand-name">比特次元</span>
+        <span class="bdc-beta">组件指南</span>
+      </a>
+      <div class="bdc-nav-end">
+        <a href="../index.html" class="bdc-btn-ghost">返回首页</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="sg-page">
+    <div class="sg-wrap">
+
+      <!-- 页面说明 -->
+      <div style="margin-bottom:4rem;">
+        <h1 style="font-size:2rem;font-weight:700;letter-spacing:-0.025em;color:var(--swatch--gray-950);margin:0 0 0.75rem;">组件样式指南</h1>
+        <p style="font-size:0.9375rem;color:var(--swatch--gray-550);max-width:560px;">
+          比特次元 所有可用的 UI 组件。新增页面时，从此处复制所需组件的 HTML 片段即可。
+          自定义类以 <code style="font-family:var(--font-mono);font-size:0.85em;background:var(--swatch--gray-100);padding:1px 5px;border-radius:3px;">bdc-</code> 开头，
+          框架类（来自 styles.css）无前缀。
+        </p>
+      </div>
+
+
+      <!-- ══ 1. 颜色系统 ══════════════════════════════════ -->
+      <div class="sg-section">
+        <div class="sg-title">01 · 颜色系统 — --swatch--*</div>
+
+        <div class="sg-label">灰阶（页面所有文字、背景、边框均从此取色）</div>
+        <div class="sg-swatch-row">
+          <div class="sg-swatch"><div class="sg-swatch-dot" style="background:var(--swatch--gray-000);"></div><div class="sg-swatch-name">gray-000<br/>white</div></div>
+          <div class="sg-swatch"><div class="sg-swatch-dot" style="background:var(--swatch--gray-050);"></div><div class="sg-swatch-name">gray-050<br/>#faf9f5</div></div>
+          <div class="sg-swatch"><div class="sg-swatch-dot" style="background:var(--swatch--gray-100);"></div><div class="sg-swatch-name">gray-100<br/>#f5f4ed</div></div>
+          <div class="sg-swatch"><div class="sg-swatch-dot" style="background:var(--swatch--gray-150);"></div><div class="sg-swatch-name">gray-150<br/>#f0eee6</div></div>
+          <div class="sg-swatch"><div class="sg-swatch-dot" style="background:var(--swatch--gray-200);"></div><div class="sg-swatch-name">gray-200<br/>#e8e6dc</div></div>
+          <div class="sg-swatch"><div class="sg-swatch-dot" style="background:var(--swatch--gray-300);"></div><div class="sg-swatch-name">gray-300<br/>#d1cfc5</div></div>
+          <div class="sg-swatch"><div class="sg-swatch-dot" style="background:var(--swatch--gray-450);"></div><div class="sg-swatch-name">gray-450<br/>#9c9a92</div></div>
+          <div class="sg-swatch"><div class="sg-swatch-dot" style="background:var(--swatch--gray-550);"></div><div class="sg-swatch-name">gray-550<br/>#73726c</div></div>
+          <div class="sg-swatch"><div class="sg-swatch-dot" style="background:var(--swatch--gray-700);"></div><div class="sg-swatch-name">gray-700<br/>#3d3d3a</div></div>
+          <div class="sg-swatch"><div class="sg-swatch-dot" style="background:var(--swatch--gray-850);"></div><div class="sg-swatch-name">gray-850<br/>#1f1e1d</div></div>
+          <div class="sg-swatch"><div class="sg-swatch-dot" style="background:var(--swatch--gray-950);"></div><div class="sg-swatch-name">gray-950<br/>#141413</div></div>
+        </div>
+
+        <div class="sg-label">品牌色</div>
+        <div class="sg-swatch-row">
+          <div class="sg-swatch"><div class="sg-swatch-dot" style="background:var(--swatch--clay);"></div><div class="sg-swatch-name">clay<br/>#d97757</div></div>
+          <div class="sg-swatch"><div class="sg-swatch-dot" style="background:var(--swatch--clay-interactive);"></div><div class="sg-swatch-name">clay-inter<br/>#c96442</div></div>
+          <div class="sg-swatch"><div class="sg-swatch-dot" style="background:var(--swatch--cactus);"></div><div class="sg-swatch-name">cactus<br/>#bcd1ca</div></div>
+          <div class="sg-swatch"><div class="sg-swatch-dot" style="background:var(--swatch--coral);"></div><div class="sg-swatch-name">coral<br/>#ebcece</div></div>
+        </div>
+      </div>
+
+
+      <!-- ══ 2. 排版 ══════════════════════════════════════ -->
+      <div class="sg-section">
+        <div class="sg-title">02 · 排版</div>
+
+        <div class="sg-block">
+          <div class="sg-label">.bdc-hero-h1 — 首屏主标题</div>
+          <h1 class="bdc-hero-h1" style="max-width:none;">云计算，为业务提速</h1>
+        </div>
+        <div class="sg-block">
+          <div class="sg-label">.bdc-section-h2 — 区块标题</div>
+          <h2 class="bdc-section-h2" style="max-width:none;">完整的云基础设施产品矩阵</h2>
+        </div>
+        <div class="sg-block">
+          <div class="sg-label">.bdc-hero-eyebrow / .bdc-section-eyebrow — 上方小标签</div>
+          <div class="bdc-hero-eyebrow">新一代企业云计算平台</div>
+        </div>
+        <div class="sg-block">
+          <div class="sg-label">.bdc-hero-p — 首屏描述</div>
+          <p class="bdc-hero-p" style="max-width:none;">北斗云为企业提供高性能弹性计算、对象存储、云原生数据库与全栈安全防护，让您专注于产品本身，而非底层运维。</p>
+        </div>
+        <div class="sg-block">
+          <div class="sg-label">.bdc-section-sub — 区块描述</div>
+          <p class="bdc-section-sub" style="max-width:none;">从计算、存储到网络与安全，一站式满足企业全栈需求，开箱即用。</p>
+        </div>
+      </div>
+
+
+      <!-- ══ 3. 按钮 ══════════════════════════════════════ -->
+      <div class="sg-section">
+        <div class="sg-title">03 · 按钮</div>
+
+        <div class="sg-block">
+          <div class="sg-label">主按钮 — .button_main_wrap + .button_main_text（框架类）</div>
+          <div class="sg-row">
+            <a href="#" class="button_main_wrap"><span class="button_main_text">免费开始试用</span></a>
+            <a href="#" class="button_main_wrap"><span class="button_main_text">开始使用</span></a>
+          </div>
+        </div>
+
+        <div class="sg-block">
+          <div class="sg-label">次级按钮 — .bdc-btn-ghost</div>
+          <div class="sg-row">
+            <a href="#" class="bdc-btn-ghost">查看产品文档</a>
+            <a href="#" class="bdc-btn-ghost">联系销售团队</a>
+          </div>
+        </div>
+
+        <div class="sg-block">
+          <div class="sg-label">组合使用</div>
+          <div class="sg-row">
+            <a href="#" class="button_main_wrap"><span class="button_main_text">免费注册</span></a>
+            <a href="#" class="bdc-btn-ghost">了解更多</a>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- ══ 4. 数据指标栏 ════════════════════════════════ -->
+      <div class="sg-section">
+        <div class="sg-title">04 · 数据指标栏 — .bdc-stats-bar</div>
+        <div class="sg-label">用于展示关键数字，通常放在 hero 下方</div>
+
+        <div class="bdc-stats-bar" style="margin-top:1rem;">
+          <div class="bdc-stat-cell">
+            <div class="bdc-stat-num">99.99%</div>
+            <div class="bdc-stat-label">服务可用率 SLA</div>
+          </div>
+          <div class="bdc-stat-cell">
+            <div class="bdc-stat-num">&lt; 5ms</div>
+            <div class="bdc-stat-label">平均网络延迟</div>
+          </div>
+          <div class="bdc-stat-cell">
+            <div class="bdc-stat-num">20+</div>
+            <div class="bdc-stat-label">数据中心节点</div>
+          </div>
+          <div class="bdc-stat-cell">
+            <div class="bdc-stat-num">1,200+</div>
+            <div class="bdc-stat-label">企业客户</div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- ══ 5. 功能卡片网格 ══════════════════════════════ -->
+      <div class="sg-section">
+        <div class="sg-title">05 · 功能卡片网格 — .bdc-feature-grid + .bdc-feature-cell</div>
+        <div class="sg-label">3 列网格，格子内带图标、标题、描述。可扩展为 6 格（2 行）或缩减为 3 格（1 行）</div>
+
+        <div class="bdc-feature-grid" style="margin-top:1rem;">
+          <div class="bdc-feature-cell">
+            <svg class="bdc-f-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
+            </svg>
+            <div class="bdc-f-title">组件标题</div>
+            <p class="bdc-f-desc">功能描述文字，说明该产品或功能的核心价值。建议 2～3 句话。</p>
+          </div>
+          <div class="bdc-feature-cell">
+            <svg class="bdc-f-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"/>
+            </svg>
+            <div class="bdc-f-title">组件标题</div>
+            <p class="bdc-f-desc">功能描述文字，说明该产品或功能的核心价值。建议 2～3 句话。</p>
+          </div>
+          <div class="bdc-feature-cell">
+            <svg class="bdc-f-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+            <div class="bdc-f-title">组件标题</div>
+            <p class="bdc-f-desc">功能描述文字，说明该产品或功能的核心价值。建议 2～3 句话。</p>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- ══ 6. 图文双栏 ════════════════════════════════════ -->
+      <div class="sg-section">
+        <div class="sg-title">06 · 图文双栏 — .bdc-two-col</div>
+        <div class="sg-label">左文右图布局，图片区域可替换为截图、插画或线框图</div>
+
+        <div class="bdc-two-col" style="margin-top:1rem;">
+          <div>
+            <div class="bdc-section-eyebrow">区块标签</div>
+            <h2 class="bdc-section-h2">双栏区块标题，<br/>可换行</h2>
+            <ul class="bdc-check-list">
+              <li><div class="bdc-check-dot"></div>核心卖点一，一句话说清楚</li>
+              <li><div class="bdc-check-dot"></div>核心卖点二，一句话说清楚</li>
+              <li><div class="bdc-check-dot"></div>核心卖点三，一句话说清楚</li>
+            </ul>
+            <a href="#" class="button_main_wrap"><span class="button_main_text">行动按钮</span></a>
+          </div>
+          <div class="bdc-showcase-frame">
+            <div class="bdc-frame-topbar">
+              <div class="bdc-frame-dot"></div><div class="bdc-frame-dot"></div><div class="bdc-frame-dot"></div>
+            </div>
+            <div class="bdc-frame-body">
+              <div class="bdc-frame-sidebar">
+                <div class="bdc-frame-item is-active"></div>
+                <div class="bdc-frame-item"></div>
+                <div class="bdc-frame-item"></div>
+                <div class="bdc-frame-item"></div>
+                <div class="bdc-frame-item"></div>
+              </div>
+              <div class="bdc-frame-main">
+                <div class="bdc-frame-card is-wide"></div>
+                <div class="bdc-frame-card"></div>
+                <div class="bdc-frame-card"></div>
+                <div class="bdc-frame-card"></div>
+                <div class="bdc-frame-card"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- ══ 7. 用户评价卡片 ════════════════════════════════ -->
+      <div class="sg-section">
+        <div class="sg-title">07 · 用户评价卡片 — .card_link_wrap（框架类）+ bdc-testi-*</div>
+        <div class="sg-label">card_link_wrap 提供边框、圆角和悬停效果</div>
+
+        <div class="bdc-testi-grid" style="margin-top:1rem;">
+          <div class="card_link_wrap">
+            <p class="bdc-testi-body">用户的真实反馈文字，说明产品给他们带来的实际价值。建议 2～4 句话，越具体越可信。</p>
+            <div class="bdc-testi-author">
+              <div class="bdc-av">张</div>
+              <div>
+                <div class="bdc-av-name">姓名</div>
+                <div class="bdc-av-role">公司 — 职位</div>
+              </div>
+            </div>
+          </div>
+          <div class="card_link_wrap">
+            <p class="bdc-testi-body">用户的真实反馈文字，说明产品给他们带来的实际价值。建议 2～4 句话，越具体越可信。</p>
+            <div class="bdc-testi-author">
+              <div class="bdc-av">李</div>
+              <div>
+                <div class="bdc-av-name">姓名</div>
+                <div class="bdc-av-role">公司 — 职位</div>
+              </div>
+            </div>
+          </div>
+          <div class="card_link_wrap">
+            <p class="bdc-testi-body">用户的真实反馈文字，说明产品给他们带来的实际价值。建议 2～4 句话，越具体越可信。</p>
+            <div class="bdc-testi-author">
+              <div class="bdc-av">王</div>
+              <div>
+                <div class="bdc-av-name">姓名</div>
+                <div class="bdc-av-role">公司 — 职位</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- ══ 8. 行动召唤横幅 ════════════════════════════════ -->
+      <div class="sg-section">
+        <div class="sg-title">08 · 行动召唤横幅 — .bdc-cta-band</div>
+        <div class="sg-label">通常放在页面底部，footer 前</div>
+
+        <div class="bdc-cta-band" style="margin-top:1rem;">
+          <h2 class="bdc-cta-h2">准备好开始了吗？</h2>
+          <p class="bdc-cta-p">注册即获 300 元体验金，30 天内免费试用全部核心功能，无需绑定信用卡。</p>
+          <div class="bdc-cta-actions">
+            <a href="#" class="button_main_wrap"><span class="button_main_text">免费注册</span></a>
+            <a href="#" class="bdc-btn-ghost">联系销售团队</a>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- ══ 9. 区块背景变体 ════════════════════════════════ -->
+      <div class="sg-section">
+        <div class="sg-title">09 · 区块背景变体</div>
+        <div class="sg-label">通过交替背景区分内容层次，无需额外设计</div>
+
+        <div style="display:flex;gap:1rem;margin-top:1rem;">
+          <div style="flex:1;padding:2rem;border:1px solid var(--swatch--gray-200);border-radius:8px;background:var(--swatch--gray-050);">
+            <div class="sg-label" style="margin-bottom:0.25rem;">.bdc-section（默认）</div>
+            <div style="font-size:0.8rem;color:var(--swatch--gray-500);">背景 gray-050 = #faf9f5</div>
+          </div>
+          <div style="flex:1;padding:2rem;border:1px solid var(--swatch--gray-200);border-radius:8px;background:var(--swatch--gray-100);">
+            <div class="sg-label" style="margin-bottom:0.25rem;">.bdc-section-alt</div>
+            <div style="font-size:0.8rem;color:var(--swatch--gray-500);">背景 gray-100 = #f5f4ed</div>
+          </div>
+          <div style="flex:1;padding:2rem;border:1px solid var(--swatch--gray-200);border-radius:8px;background:var(--swatch--gray-000);">
+            <div class="sg-label" style="margin-bottom:0.25rem;">纯白区块</div>
+            <div style="font-size:0.8rem;color:var(--swatch--gray-500);">背景 gray-000 = white</div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- ══ 10. 新增页面说明 ════════════════════════════════ -->
+      <div class="sg-section">
+        <div class="sg-title">10 · 新增页面操作流程</div>
+        <ol style="font-size:0.9rem;line-height:2;color:var(--swatch--gray-700);padding-left:1.5rem;">
+          <li>复制 <code style="font-family:var(--font-mono);font-size:0.85em;background:var(--swatch--gray-100);padding:1px 5px;border-radius:3px;">_template.html</code> 到 <code style="font-family:var(--font-mono);font-size:0.85em;background:var(--swatch--gray-100);padding:1px 5px;border-radius:3px;">pages/</code> 目录，改名（如 <code style="font-family:var(--font-mono);font-size:0.85em;background:var(--swatch--gray-100);padding:1px 5px;border-radius:3px;">pricing.html</code>）</li>
+          <li>修改 <code style="font-family:var(--font-mono);font-size:0.85em;background:var(--swatch--gray-100);padding:1px 5px;border-radius:3px;">&lt;title&gt;</code> 标签</li>
+          <li>在 <code style="font-family:var(--font-mono);font-size:0.85em;background:var(--swatch--gray-100);padding:1px 5px;border-radius:3px;">&lt;main&gt;</code> 区域内，从本页面复制所需组件的 HTML 片段</li>
+          <li>替换文字内容即可，不需要写任何 CSS</li>
+          <li>如需新组件，在 <code style="font-family:var(--font-mono);font-size:0.85em;background:var(--swatch--gray-100);padding:1px 5px;border-radius:3px;">css/bdc.css</code> 末尾追加，并在本页面补充展示</li>
+        </ol>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

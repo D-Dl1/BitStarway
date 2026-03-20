@@ -1,0 +1,17 @@
+# 忽略系统冗余文件
+.DS_Store
+Thumbs.db
+
+# 忽略临时设计稿、需求文档及参考网页 (Path A: 保持仓库专业性)
+当前状态.png
+老板要求*.png
+The AI for Problem Solvers*.html
+老一辈AI的遗言-必读.md
+V3方案.md
+_template.html
+
+# 忽略本地开发环境配置
+.user/
+.vscode/
+.idea/
+node_modules/

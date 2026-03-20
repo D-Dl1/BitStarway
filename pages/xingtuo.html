@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>比特星途 — AI 工具部署与托管</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="../css/bdc.css" />
+</head>
+<body>
+
+  <!-- ═══ NAV ══════════════════════════════════════════════ -->
+  <header class="nav_wrap">
+    <div class="bdc-nav-inner">
+      <a href="xingtuo.html" class="bdc-brand">
+        <div class="bdc-brand-mark">
+          <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="8" cy="3" r="1.6"/><circle cx="3" cy="11" r="1.6"/><circle cx="13" cy="11" r="1.6"/>
+            <line x1="8" y1="3" x2="3" y2="11" stroke="white" stroke-width="1.3"/>
+            <line x1="8" y1="3" x2="13" y2="11" stroke="white" stroke-width="1.3"/>
+            <line x1="3" y1="11" x2="13" y2="11" stroke="white" stroke-width="1.3"/>
+          </svg>
+        </div>
+        <span class="bdc-brand-name">比特星途</span>
+      </a>
+      <nav aria-label="主导航">
+        <ul class="bdc-nav-list">
+          <li class="bdc-nav-item"><a class="bdc-nav-trigger" href="xingtuo.html">产品</a></li>
+          <li class="bdc-nav-item"><a class="bdc-nav-trigger" href="pricing.html">定价</a></li>
+          <li class="bdc-nav-item"><a class="bdc-nav-trigger" href="about.html">关于</a></li>
+        </ul>
+      </nav>
+      <div class="bdc-nav-end">
+        <button class="bdc-hamburger" type="button" aria-label="菜单"><span></span><span></span><span></span></button>
+        <a href="contact.html" class="button_main_wrap"><span class="button_main_text">免费咨询 &rarr;</span></a>
+      </div>
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- ═══ HERO ══════════════════════════════════════════════ -->
+    <section class="bdc-hero">
+      <div class="bdc-wrap">
+        <div class="bdc-two-col" style="gap:4rem;">
+          <div>
+            <div class="bdc-hero-eyebrow bdc-anim-1">比特星途</div>
+            <h1 class="bdc-hero-h1 bdc-anim-2">你的专属 AI，<br/>随时在 Telegram<br/>等着你</h1>
+            <p class="bdc-hero-p bdc-anim-3">
+              我们在自有设备上为你部署 OpenClaw，接入你选定的模型，打通 Telegram 或 WhatsApp 频道。你发消息，AI 回复。其余的全是我们的事。
+            </p>
+            <div class="bdc-hero-actions bdc-anim-3">
+              <a href="pricing.html" class="button_main_wrap"><span class="button_main_text">查看套餐</span></a>
+              <a href="contact.html" class="bdc-btn-ghost">免费咨询</a>
+            </div>
+          </div>
+
+          <!-- Agent 任务示意 -->
+          <div class="bdc-chat-frame bdc-anim-4">
+            <div class="bdc-chat-topbar">
+              <div class="bdc-chat-avatar">
+                <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="8" cy="3" r="1.4"/><circle cx="3" cy="11" r="1.4"/><circle cx="13" cy="11" r="1.4"/>
+                  <line x1="8" y1="3" x2="3" y2="11" stroke="white" stroke-width="1.2"/>
+                  <line x1="8" y1="3" x2="13" y2="11" stroke="white" stroke-width="1.2"/>
+                  <line x1="3" y1="11" x2="13" y2="11" stroke="white" stroke-width="1.2"/>
+                </svg>
+              </div>
+              <div>
+                <div class="bdc-chat-title">比特星途 Agent</div>
+                <div class="bdc-chat-subtitle"><span style="display:inline-block;width:7px;height:7px;border-radius:50%;background:#7ec8a0;margin-right:4px;vertical-align:middle;" class="bdc-pulse"></span>任务执行中 · DeepSeek R1</div>
+              </div>
+            </div>
+            <div class="bdc-chat-body">
+              <div class="bdc-chat-msg is-user">把我这 300 份客户反馈按问题类型分类，统计各类频率，找出最严重的五个问题，写成报告发我</div>
+              <div class="bdc-chat-msg is-ai">收到，我开始处理了，完成后发你，不需要等我。</div>
+              <!-- 任务日志 -->
+              <div style="background:var(--swatch--gray-950);border-radius:8px;padding:0.75rem 0.875rem;font-family:monospace;font-size:0.72rem;color:var(--swatch--gray-500);line-height:1.85;margin-top:0.25rem;">
+                <div><span style="color:var(--swatch--gray-600);">09:14</span> 读取反馈文件 (300 条)…</div>
+                <div><span style="color:var(--swatch--gray-600);">09:14</span> <span style="color:#7ec8a0;">✓</span> 分类完成：8 个问题类型</div>
+                <div><span style="color:var(--swatch--gray-600);">09:21</span> 深度分析高频问题…</div>
+                <div><span style="color:var(--swatch--gray-600);">10:48</span> <span style="color:#7ec8a0;">✓</span> 报告生成完毕</div>
+                <div style="color:var(--swatch--clay);">10:48 → 已发送至 Telegram</div>
+              </div>
+              <div class="bdc-chat-msg is-ai" style="margin-top:0.25rem;">报告已发你。最严重的问题是「发货延迟」，占所有投诉的 34%，建议优先处理。<span class="bdc-cursor"></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══ WHAT IS OPENCLAW ══════════════════════════════════ -->
+    <section class="bdc-section bdc-section-alt">
+      <div class="bdc-wrap">
+        <div class="bdc-two-col" style="gap:4rem;">
+
+          <!-- 架构图 -->
+          <div class="bdc-arch bdc-reveal-left">
+            <div class="bdc-arch-row">
+              <div class="bdc-arch-box">Telegram</div>
+              <div class="bdc-arch-arrow">→</div>
+              <div class="bdc-arch-box is-accent">OpenClaw</div>
+              <div class="bdc-arch-arrow">→</div>
+              <div class="bdc-arch-box">DeepSeek API</div>
+            </div>
+            <div class="bdc-arch-arrow" style="transform:rotate(90deg);margin:0.25rem 0;">↓</div>
+            <div class="bdc-arch-row">
+              <div class="bdc-arch-box">WhatsApp</div>
+              <div class="bdc-arch-arrow">→</div>
+              <div class="bdc-arch-box is-accent">OpenClaw</div>
+              <div class="bdc-arch-arrow">→</div>
+              <div class="bdc-arch-box">Kimi API</div>
+            </div>
+            <div class="bdc-arch-label" style="margin-top:1rem;">每位用户独立 Docker 容器 · 运行于香橙派 5 Plus 16G</div>
+            <div style="margin-top:1.25rem;display:flex;align-items:center;gap:0.5rem;">
+              <div class="bdc-arch-box is-main" style="font-size:0.75rem;">香橙派 5 Plus 16G</div>
+              <div class="bdc-arch-arrow">·</div>
+              <div class="bdc-arch-box" style="font-size:0.75rem;">frp 网络穿透（可选）</div>
+            </div>
+          </div>
+
+          <div class="bdc-reveal-right">
+            <div class="bdc-section-eyebrow">OpenClaw 是什么</div>
+            <h2 class="bdc-section-h2">连接你的消息软件与 AI 模型的核心引擎</h2>
+            <p class="bdc-section-sub">
+              OpenClaw 是运行在设备上的 AI Agent 框架。它负责接收你在 Telegram 或 WhatsApp 发出的消息，调用你选定的模型 API 处理请求，再把结果返回给你。整个过程在你自己的隔离容器里完成，数据不经过任何第三方服务器——适合处理经营数据、客户信息、私人文件等不方便上传 ChatGPT 的内容。
+            </p>
+            <ul class="bdc-check-list">
+              <li><span class="bdc-check-dot"></span>支持同时接入多个模型，随时通过配置文件切换</li>
+              <li><span class="bdc-check-dot"></span>每位用户独立 Docker 容器，完全隔离，互不干扰</li>
+              <li><span class="bdc-check-dot"></span>运行在我们自有的香橙派 5 Plus 16G 专属设备上</li>
+              <li><span class="bdc-check-dot"></span>可选 frp 网络穿透，任意网络环境均可访问</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══ FEATURES ════════════════════════════════════════
+         id="features"
+    ══════════════════════════════════════════════════════════ -->
+    <section class="bdc-section" id="features">
+      <div class="bdc-wrap">
+        <div class="bdc-section-eyebrow">我们提供什么</div>
+        <h2 class="bdc-section-h2">从选模型到每天用，全程不需要你动手</h2>
+
+        <div class="bdc-alt-row" style="padding-top:2.5rem;">
+          <div class="bdc-reveal-left">
+            <div class="bdc-alt-eyebrow">AI 模型调研报告</div>
+            <h3 class="bdc-alt-h3">我们研究，你直接用结论</h3>
+            <p class="bdc-alt-p">
+              市面主流方案价格差异巨大，同一任务 Kimi API 可能比 ChatGPT Plus 便宜 80%。我们系统评估 Kimi API、MiniMax、Claude、Gemini、DeepSeek、Qwen、GLM、Grok、ChatGPT 等方案的定价、中文能力与适用场景，结合你的真实使用习惯，输出一份书面推荐报告，直接告诉你用哪个、为什么、怎么配置。
+            </p>
+            <a href="pricing.html" class="bdc-btn-ghost">了解调研服务 &rarr;</a>
+          </div>
+          <div class="bdc-reveal-right" style="display:flex;flex-direction:column;gap:0.75rem;">
+            <div style="border:1px solid var(--swatch--gray-200);border-radius:12px;overflow:hidden;background:var(--swatch--gray-000);">
+              <div style="padding:1rem 1.25rem;border-bottom:1px solid var(--swatch--gray-150);font-size:0.8rem;font-weight:600;color:var(--swatch--gray-550);">模型方案对比（示意）</div>
+              <div style="padding:0.75rem 1.25rem;display:flex;flex-direction:column;gap:0.5rem;">
+                <div style="display:flex;align-items:center;justify-content:space-between;font-size:0.8rem;">
+                  <span style="color:var(--swatch--gray-700);">DeepSeek V3</span>
+                  <div style="display:flex;align-items:center;gap:0.5rem;">
+                    <div style="width:80px;height:6px;border-radius:3px;background:var(--swatch--gray-150);overflow:hidden;"><div style="width:95%;height:100%;background:var(--swatch--clay);border-radius:3px;"></div></div>
+                    <span style="font-size:0.75rem;color:var(--swatch--gray-500);">$0.27/M</span>
+                  </div>
+                </div>
+                <div style="display:flex;align-items:center;justify-content:space-between;font-size:0.8rem;">
+                  <span style="color:var(--swatch--gray-700);">Kimi API</span>
+                  <div style="display:flex;align-items:center;gap:0.5rem;">
+                    <div style="width:80px;height:6px;border-radius:3px;background:var(--swatch--gray-150);overflow:hidden;"><div style="width:80%;height:100%;background:var(--swatch--clay);opacity:0.7;border-radius:3px;"></div></div>
+                    <span style="font-size:0.75rem;color:var(--swatch--gray-500);">$0.60/M</span>
+                  </div>
+                </div>
+                <div style="display:flex;align-items:center;justify-content:space-between;font-size:0.8rem;">
+                  <span style="color:var(--swatch--gray-700);">GPT-4o</span>
+                  <div style="display:flex;align-items:center;gap:0.5rem;">
+                    <div style="width:80px;height:6px;border-radius:3px;background:var(--swatch--gray-150);overflow:hidden;"><div style="width:30%;height:100%;background:var(--swatch--gray-300);border-radius:3px;"></div></div>
+                    <span style="font-size:0.75rem;color:var(--swatch--gray-500);">$5.00/M</span>
+                  </div>
+                </div>
+                <div style="display:flex;align-items:center;justify-content:space-between;font-size:0.8rem;">
+                  <span style="color:var(--swatch--gray-700);">Claude Pro（订阅）</span>
+                  <div style="display:flex;align-items:center;gap:0.5rem;">
+                    <div style="width:80px;height:6px;border-radius:3px;background:var(--swatch--gray-150);overflow:hidden;"><div style="width:20%;height:100%;background:var(--swatch--gray-300);border-radius:3px;"></div></div>
+                    <span style="font-size:0.75rem;color:var(--swatch--gray-500);">$20/月</span>
+                  </div>
+                </div>
+              </div>
+              <div style="padding:0.625rem 1.25rem;background:var(--swatch--gray-100);border-top:1px solid var(--swatch--gray-150);font-size:0.75rem;color:var(--swatch--clay);font-weight:600;">推荐：DeepSeek V3，性价比最高</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bdc-alt-row is-reversed">
+          <div class="bdc-reveal-right">
+            <div class="bdc-alt-eyebrow">OpenClaw 部署安装</div>
+            <h3 class="bdc-alt-h3">交付时你直接能用</h3>
+            <p class="bdc-alt-p">
+              我们在香橙派 5 Plus 16G 上为你新建一个独立的 Docker 容器，在其中部署并配置 OpenClaw，填入你的模型 API Key，打通 Telegram 或 WhatsApp 频道。整个过程上门（维也纳地区）或远程均可，完成后你直接发消息就能用，不需要经历任何技术过程。
+            </p>
+            <a href="pricing.html" class="bdc-btn-ghost">查看安装费用 &rarr;</a>
+          </div>
+          <div class="bdc-reveal-left">
+            <div style="background:var(--swatch--gray-950);border-radius:12px;padding:1.25rem 1.5rem;font-family:monospace;font-size:0.775rem;line-height:1.9;color:var(--swatch--gray-400);">
+              <div style="color:var(--swatch--gray-600);margin-bottom:0.5rem;"># 为用户新建隔离容器</div>
+              <div><span style="color:#7ec8a0;">$</span> docker run -d \</div>
+              <div>&nbsp;&nbsp;--name <span style="color:var(--swatch--clay);">user-chen-001</span> \</div>
+              <div>&nbsp;&nbsp;-e MODEL_API=deepseek \</div>
+              <div>&nbsp;&nbsp;-e CHANNEL=telegram \</div>
+              <div>&nbsp;&nbsp;-e API_KEY=<span style="color:var(--swatch--clay);">sk-***</span> \</div>
+              <div>&nbsp;&nbsp;openclaw:latest</div>
+              <div style="margin-top:0.75rem;color:var(--swatch--gray-600);"># 验证运行状态</div>
+              <div><span style="color:#7ec8a0;">$</span> docker ps | grep user-chen</div>
+              <div style="color:#7ec8a0;">✓ Container running · Port 8080</div>
+              <div style="color:#7ec8a0;">✓ Telegram webhook registered</div>
+              <div style="color:#7ec8a0;">✓ DeepSeek API connected</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bdc-alt-row">
+          <div class="bdc-reveal-left">
+            <div class="bdc-alt-eyebrow">持续托管运维</div>
+            <h3 class="bdc-alt-h3">OpenClaw 跑起来，我们就一直盯着</h3>
+            <p class="bdc-alt-p">
+              部署完成后，我们负责设备和系统层面的日常维护，确保你的 OpenClaw 实例始终在线。标准套餐及以上用户，我们还会主动追踪模型市场变化——DeepSeek 降价了、有新的更好的模型出来了，我们第一时间通知你，评估是否值得切换。
+            </p>
+            <a href="pricing.html" class="bdc-btn-ghost">查看套餐对比 &rarr;</a>
+          </div>
+          <div class="bdc-reveal-right" style="display:flex;flex-direction:column;gap:0.75rem;">
+            <div style="border:1px solid var(--swatch--gray-200);border-radius:12px;padding:1.25rem;background:var(--swatch--gray-000);">
+              <div style="font-size:0.75rem;font-weight:600;color:var(--swatch--gray-450);margin-bottom:1rem;">容器运行状态</div>
+              <div style="display:flex;flex-direction:column;gap:0.625rem;">
+                <div style="display:flex;align-items:center;justify-content:space-between;font-size:0.8rem;">
+                  <div style="display:flex;align-items:center;gap:0.5rem;"><div class="bdc-pulse" style="width:7px;height:7px;border-radius:50%;background:#7ec8a0;flex-shrink:0;"></div><span style="color:var(--swatch--gray-700);">user-chen-001</span></div>
+                  <span style="color:var(--swatch--gray-450);font-size:0.75rem;">运行 47 天</span>
+                </div>
+                <div style="display:flex;align-items:center;justify-content:space-between;font-size:0.8rem;">
+                  <div style="display:flex;align-items:center;gap:0.5rem;"><div class="bdc-pulse" style="width:7px;height:7px;border-radius:50%;background:#7ec8a0;flex-shrink:0;animation-delay:0.7s;"></div><span style="color:var(--swatch--gray-700);">user-wang-002</span></div>
+                  <span style="color:var(--swatch--gray-450);font-size:0.75rem;">运行 23 天</span>
+                </div>
+                <div style="display:flex;align-items:center;justify-content:space-between;font-size:0.8rem;">
+                  <div style="display:flex;align-items:center;gap:0.5rem;"><div class="bdc-pulse" style="width:7px;height:7px;border-radius:50%;background:#7ec8a0;flex-shrink:0;animation-delay:1.4s;"></div><span style="color:var(--swatch--gray-700);">user-li-003</span></div>
+                  <span style="color:var(--swatch--gray-450);font-size:0.75rem;">运行 8 天</span>
+                </div>
+              </div>
+            </div>
+            <div style="border:1px solid var(--swatch--clay);border-radius:12px;padding:1rem 1.25rem;background:var(--swatch--gray-000);">
+              <div style="font-size:0.75rem;font-weight:600;color:var(--swatch--clay);margin-bottom:0.375rem;">模型市场提醒</div>
+              <div style="font-size:0.8125rem;color:var(--swatch--gray-700);line-height:1.55;">DeepSeek V3 本月降价 40%，当前每百万 token 仅需 $0.27。建议从 Kimi API 切换，预计每月节省 €8–12。</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bdc-alt-row is-reversed">
+          <div class="bdc-reveal-right">
+            <div class="bdc-alt-eyebrow">网络穿透（按需）</div>
+            <h3 class="bdc-alt-h3">出门在外也能用</h3>
+            <p class="bdc-alt-p">
+              OpenClaw 默认在你的家庭网络内可访问。如果你需要在任意网络环境下都能使用——出门、手机、咖啡馆——可以叠加 frp 网络穿透方案，每月额外 €6，随时开通，随时取消。
+            </p>
+            <a href="pricing.html" class="bdc-btn-ghost">了解附加服务 &rarr;</a>
+          </div>
+          <div class="bdc-arch bdc-reveal-left" style="padding:1.75rem;">
+            <div style="font-size:0.75rem;font-weight:600;color:var(--swatch--gray-450);margin-bottom:1rem;align-self:flex-start;">网络架构（开启穿透后）</div>
+            <div class="bdc-arch-row">
+              <div class="bdc-arch-box" style="text-align:center;">📱<br/>手机<br/><span style="font-weight:400;color:var(--swatch--gray-450);">任意网络</span></div>
+              <div class="bdc-arch-arrow">→</div>
+              <div class="bdc-arch-box is-accent">frp<br/>穿透服务器</div>
+              <div class="bdc-arch-arrow">→</div>
+              <div class="bdc-arch-box is-main">OpenClaw<br/><span style="font-weight:400;font-size:0.7rem;color:var(--swatch--gray-400);">香橙派设备</span></div>
+            </div>
+            <div class="bdc-arch-label" style="margin-top:1rem;">未开启时：仅限家庭 Wi-Fi 内访问</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ═══ MODELS ════════════════════════════════════════
+         id="models"
+    ══════════════════════════════════════════════════════════ -->
+    <section class="bdc-section bdc-section-alt" id="models">
+      <div class="bdc-wrap">
+        <div class="bdc-section-eyebrow bdc-reveal">支持接入</div>
+        <h2 class="bdc-section-h2 bdc-reveal">OpenClaw 支持接入的主流模型</h2>
+        <p class="bdc-section-sub bdc-reveal" style="max-width:620px;">
+          通过配置文件管理所有模型接入，切换不需要改代码，几分钟内完成。API Key 由你自己向服务商申请，费用直接付给服务商，我们负责配置与切换。不熟悉注册流程也没关系，我们可以协助。
+        </p>
+      </div>
+
+      <!-- 跑马灯：三行，全宽，速度各异 -->
+      <div class="bdc-marquee-wrap bdc-reveal" style="margin-top:2rem;">
+        <!-- 行 1：正向，中速 -->
+        <div class="bdc-marquee-track">
+          <div class="bdc-marquee-inner">
+            <span class="bdc-model-chip">DeepSeek V3</span>
+            <span class="bdc-model-chip">Kimi API</span>
+            <span class="bdc-model-chip">Claude 3.7 Sonnet</span>
+            <span class="bdc-model-chip">Gemini 2.0 Flash</span>
+            <span class="bdc-model-chip">GPT-4o</span>
+            <span class="bdc-model-chip">Qwen-Max</span>
+            <span class="bdc-model-chip">DeepSeek R1</span>
+            <span class="bdc-model-chip">Kimi API</span>
+            <span class="bdc-model-chip">Claude 3.7 Sonnet</span>
+            <span class="bdc-model-chip">Gemini 2.0 Flash</span>
+            <span class="bdc-model-chip">GPT-4o</span>
+            <span class="bdc-model-chip">Qwen-Max</span>
+            <!-- 复制无缝循环 -->
+            <span class="bdc-model-chip">DeepSeek V3</span>
+            <span class="bdc-model-chip">Kimi API</span>
+            <span class="bdc-model-chip">Claude 3.7 Sonnet</span>
+            <span class="bdc-model-chip">Gemini 2.0 Flash</span>
+            <span class="bdc-model-chip">GPT-4o</span>
+            <span class="bdc-model-chip">Qwen-Max</span>
+            <span class="bdc-model-chip">DeepSeek R1</span>
+            <span class="bdc-model-chip">Kimi API</span>
+            <span class="bdc-model-chip">Claude 3.7 Sonnet</span>
+            <span class="bdc-model-chip">Gemini 2.0 Flash</span>
+            <span class="bdc-model-chip">GPT-4o</span>
+            <span class="bdc-model-chip">Qwen-Max</span>
+          </div>
+        </div>
+        <!-- 行 2：反向，慢速 -->
+        <div class="bdc-marquee-track">
+          <div class="bdc-marquee-inner is-rev">
+            <span class="bdc-model-chip">MiniMax</span>
+            <span class="bdc-model-chip">GLM-4（智谱）</span>
+            <span class="bdc-model-chip">Grok-3</span>
+            <span class="bdc-model-chip">DeepSeek V3</span>
+            <span class="bdc-model-chip">本地模型（Ollama）</span>
+            <span class="bdc-model-chip">Gemini Pro</span>
+            <span class="bdc-model-chip">Claude Haiku</span>
+            <span class="bdc-model-chip">Qwen-Plus</span>
+            <span class="bdc-model-chip">MiniMax</span>
+            <span class="bdc-model-chip">GLM-4（智谱）</span>
+            <span class="bdc-model-chip">Grok-3</span>
+            <span class="bdc-model-chip">DeepSeek V3</span>
+            <!-- 复制 -->
+            <span class="bdc-model-chip">MiniMax</span>
+            <span class="bdc-model-chip">GLM-4（智谱）</span>
+            <span class="bdc-model-chip">Grok-3</span>
+            <span class="bdc-model-chip">DeepSeek V3</span>
+            <span class="bdc-model-chip">本地模型（Ollama）</span>
+            <span class="bdc-model-chip">Gemini Pro</span>
+            <span class="bdc-model-chip">Claude Haiku</span>
+            <span class="bdc-model-chip">Qwen-Plus</span>
+            <span class="bdc-model-chip">MiniMax</span>
+            <span class="bdc-model-chip">GLM-4（智谱）</span>
+            <span class="bdc-model-chip">Grok-3</span>
+            <span class="bdc-model-chip">DeepSeek V3</span>
+          </div>
+        </div>
+        <!-- 行 3：正向，快速 -->
+        <div class="bdc-marquee-track">
+          <div class="bdc-marquee-inner is-fast">
+            <span class="bdc-model-chip is-more">持续接入新模型</span>
+            <span class="bdc-model-chip">GPT-4o mini</span>
+            <span class="bdc-model-chip">Kimi k1.5</span>
+            <span class="bdc-model-chip">DeepSeek R1</span>
+            <span class="bdc-model-chip is-more">自定义 API 端点</span>
+            <span class="bdc-model-chip">Gemini Flash Thinking</span>
+            <span class="bdc-model-chip">Claude Opus</span>
+            <span class="bdc-model-chip">Qwen-Turbo</span>
+            <span class="bdc-model-chip is-more">持续接入新模型</span>
+            <span class="bdc-model-chip">GPT-4o mini</span>
+            <span class="bdc-model-chip">Kimi k1.5</span>
+            <span class="bdc-model-chip">DeepSeek R1</span>
+            <!-- 复制 -->
+            <span class="bdc-model-chip is-more">持续接入新模型</span>
+            <span class="bdc-model-chip">GPT-4o mini</span>
+            <span class="bdc-model-chip">Kimi k1.5</span>
+            <span class="bdc-model-chip">DeepSeek R1</span>
+            <span class="bdc-model-chip is-more">自定义 API 端点</span>
+            <span class="bdc-model-chip">Gemini Flash Thinking</span>
+            <span class="bdc-model-chip">Claude Opus</span>
+            <span class="bdc-model-chip">Qwen-Turbo</span>
+            <span class="bdc-model-chip is-more">持续接入新模型</span>
+            <span class="bdc-model-chip">GPT-4o mini</span>
+            <span class="bdc-model-chip">Kimi k1.5</span>
+            <span class="bdc-model-chip">DeepSeek R1</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══ WHO FOR ════════════════════════════════════════
+         id="who"
+    ══════════════════════════════════════════════════════════ -->
+    <section class="bdc-section" id="who">
+      <div class="bdc-wrap">
+        <div class="bdc-section-eyebrow">适合人群</div>
+        <h2 class="bdc-section-h2">你是否也有这些困扰</h2>
+        <div class="bdc-who-grid" style="margin-top:2rem;">
+          <div class="bdc-who-card bdc-reveal bdc-reveal-d1">
+            <div class="bdc-who-title">适合你，如果……</div>
+            <ul class="bdc-who-list">
+              <li><span class="bdc-who-dot"></span>完全不懂技术，但想认真用好 AI</li>
+              <li><span class="bdc-who-dot"></span>觉得 ChatGPT Plus / Claude Pro 每月 $20 太贵</li>
+              <li><span class="bdc-who-dot"></span>不知道哪个模型最适合自己、最省钱</li>
+              <li><span class="bdc-who-dot"></span>希望有人帮你持续追踪最新省钱方案</li>
+              <li><span class="bdc-who-dot"></span>需要稳定运行，不想自己维护 OpenClaw</li>
+              <li><span class="bdc-who-dot"></span>习惯用 Telegram 或 WhatsApp，不想学新软件</li>
+            </ul>
+          </div>
+          <div class="bdc-who-card bdc-reveal bdc-reveal-d2">
+            <div class="bdc-who-title">典型用户场景</div>
+            <ul class="bdc-who-list">
+              <li><span class="bdc-who-dot"></span>在奥地利、德国生活的华人，需要中文 AI 助手</li>
+              <li><span class="bdc-who-dot"></span>个体经营者，日常需要写作、翻译、分析</li>
+              <li><span class="bdc-who-dot"></span>留学生，预算有限但想用上质量好的模型</li>
+              <li><span class="bdc-who-dot"></span>小团队，想共用一套 OpenClaw + 模型方案</li>
+              <li><span class="bdc-who-dot"></span>已经在用但觉得贵，想找更省钱的替代方案</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══ CTA ════════════════════════════════════════════ -->
+    <div class="bdc-cta-band">
+      <h2 class="bdc-cta-h2">准备好开始了吗？</h2>
+      <p class="bdc-cta-p">免费咨询，告诉我们你的需求，我们帮你评估最适合的 OpenClaw 方案，没有任何压力。</p>
+      <div class="bdc-cta-actions">
+        <a href="pricing.html" class="button_main_wrap"><span class="button_main_text">查看定价</span></a>
+        <a href="contact.html" class="bdc-btn-ghost">免费咨询</a>
+      </div>
+    </div>
+
+  </main>
+
+
+  <!-- ═══ FOOTER ════════════════════════════════════════════ -->
+  <footer class="bdc-footer">
+    <div class="bdc-footer-grid">
+      <div>
+        <a href="../index.html" class="bdc-brand">
+          <div class="bdc-brand-mark">
+            <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="8" cy="3" r="1.6"/><circle cx="3" cy="11" r="1.6"/><circle cx="13" cy="11" r="1.6"/>
+              <line x1="8" y1="3" x2="3" y2="11" stroke="white" stroke-width="1.3"/>
+              <line x1="8" y1="3" x2="13" y2="11" stroke="white" stroke-width="1.3"/>
+              <line x1="3" y1="11" x2="13" y2="11" stroke="white" stroke-width="1.3"/>
+            </svg>
+          </div>
+          <span class="bdc-brand-name">比特星途</span>
+        </a>
+        <p class="bdc-footer-tagline">把复杂交给我们，把省下的留给你。</p>
+        <p class="bdc-footer-tagline" style="margin-top:0.5rem;">比特次元旗下产品</p>
+      </div>
+      <div>
+        <div class="bdc-footer-col-title">产品</div>
+        <ul class="bdc-footer-links">
+          <li><a href="xingtuo.html">产品概览</a></li>
+          <li><a href="xingtuo.html#features">功能介绍</a></li>
+          <li><a href="xingtuo.html#models">支持模型</a></li>
+          <li><a href="pricing.html">定价方案</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="bdc-footer-col-title">公司</div>
+        <ul class="bdc-footer-links">
+          <li><a href="about.html">关于我们</a></li>
+          <li><a href="contact.html">联系我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="bdc-footer-col-title">联系方式</div>
+        <ul class="bdc-footer-links">
+          <li><a href="mailto:donaldsmithfromusa@gmail.com">donaldsmithfromusa@gmail.com</a></li>
+          <li><a href="https://wa.me/436812013265" target="_blank" rel="noopener">WhatsApp +43 681 2013 2650</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bdc-footer-bottom">
+      <span>&copy; 2025 比特次元</span>
+      <div class="bdc-footer-bottom-links">
+        <a href="#">隐私政策</a>
+        <a href="#">服务条款</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.querySelectorAll('.bdc-has-dropdown .bdc-nav-trigger').forEach(function (t) {
+        t.addEventListener('click', function (e) {
+          e.stopPropagation();
+          var item = t.closest('.bdc-has-dropdown');
+          var open = item.classList.contains('is-open');
+          document.querySelectorAll('.bdc-has-dropdown').forEach(function (el) { el.classList.remove('is-open'); });
+          if (!open) item.classList.add('is-open');
+        });
+      });
+      document.addEventListener('click', function () {
+        document.querySelectorAll('.bdc-has-dropdown').forEach(function (el) { el.classList.remove('is-open'); });
+      });
+      if ('IntersectionObserver' in window) {
+        var ro = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { e.target.classList.add('is-visible'); ro.unobserve(e.target); }
+          });
+        }, { threshold: 0.08 });
+        document.querySelectorAll('.bdc-reveal, .bdc-reveal-left, .bdc-reveal-right, .bdc-reveal-scale').forEach(function (el) { ro.observe(el); });
+      } else {
+        document.querySelectorAll('.bdc-reveal, .bdc-reveal-left, .bdc-reveal-right, .bdc-reveal-scale').forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+
+</body>
+</html>
